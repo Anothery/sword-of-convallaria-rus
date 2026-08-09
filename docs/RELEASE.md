@@ -49,6 +49,12 @@ dist/assets/lua/lua_dblang_en.unity3d
 Шрифты в `dist/assets/` живут постоянно; пересобираются только скриптами
 печки (`bake_cyrillic.py` и др.), не `build_ru_bundle.py`.
 
+**Шрифтовой пайплайн ЗАМОРОЖЕН**: готовый `font.unity3d` (как и
+`login_font.unity3d` и `localization/en/font.unity3d`) входит в каждый релиз
+**без изменений**. Не перерендеривать и не пересобирать, пока не всплывёт
+баг глифа или XD не изменит font-бандлы в апдейте игры (тогда — печь из
+новых чистых оригиналов по README, + `tighten_baked.py` ×0.80).
+
 ## Версия и зип
 
 1. Поднять версию в `dist/УСТАНОВКА.txt`:
@@ -90,8 +96,9 @@ TM в репо хранится сжатой: `tm/tm_ru.json.gz`. Перед р�
 ```bash
 cd /e/soc_translation/_ru_tools
 gzip -c tm/tm_ru.json > /e/soc_translation/_ru_repo/tm/tm_ru.json.gz
-# при изменениях также синкнуть: data/ (speakers_gender.json, speaker_map.json,
-# glossary_ru.json), docs/, tools/ (новые/изменённые скрипты пайплайна)
+# при изменениях также синкнуть: data/ (speakers_gender.json, line_speaker_map2.json,
+# scenario_speaker_map.json, glossary_ru.json, review_context.txt), docs/,
+# tools/ (новые/изменённые скрипты пайплайна)
 cd /e/soc_translation/_ru_repo
 git add -A
 git -c user.name="Anothery" -c user.email="mezjevov.a@masterspro.app" commit -m "v0.0.6: ..."

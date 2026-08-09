@@ -1,0 +1,723 @@
+GLOSSARY (EN term = fixed RU term, use exactly):
+AP = ОД; ATK = АТК; Abyss = Абисс; Academy = Академия; Acambe = Акамбе; Account = Аккаунт; Action Points = Очки действия; Activity = Активность; Affinity = Сродство; Afra = Афра; Agata = Агата; Alert = Тревога; Alexei = Алексей; All = Все; Alley = Переулок; Allies = Союзники; Ally = Союзник; Altar = Алтарь; Angel = Ангел; Anna = Анна; AoE = по площади; Arashi Gold Raiders = Золотые рейдеры Араси; Arena = Арена; Arman = Арман; Armor = Броня; Armored Frostbug = Бронированный морозный жук; Armorscale Beast = Бронечешуйный зверь; Arrow Tower = Стрелковая башня; Ascension = Вознесение; Asrid = Асрид; Assist = Содействие; Astra = Астра; Astral = Астральный; Attack = Атака; Attack! = В атаку!; Augment = Усилитель; Auguste = Август; Auto-battle = Автобой; Available = Доступно; Avatar of Tarot = Аватар Таро; Awakening = Пробуждение; Axe = Топор; Ayishah = Аиша; Back = Назад; Ballad = Баллада; Ballista = Баллиста; Banner = Баннер; Banner of Convallaria = Знамя Конвалларии; Bat = Летучая мышь; Battle = Битва; Battle Pass = Боевой пропуск; Beacon = Маяк; Beam Cannon Turret = Турель лучевой пушки; Beast = Зверь; Believer = Послушник; Beryl = Берил; Bishop = Бишоп; Black Wolf King = Король Чёрных Волков; Blackmane Wild Boar = Черногривый вепрь; Blade = Блейд; Bladefang Tiger = Клинкозубый тигр; Bleed = Кровотечение; Blessing = Благословение; Block = Блок; Bloodtusk = Кровоклык; Blue Parrot = Синий попугай; Bogna = Богна; Bond = Связь; Bond Adventure = Приключение связи; Bone Tyrant = Костяной тиран; Boss = Босс; Boss Drum = Барабан босса; Bow = Лук; Breaker = Сокрушитель; Bridge = Мост; Buff = Усиление; Bundle = Комплект; Bureau = Бюро; Burn = Горение; Buy = Купить; CD = ПЗ; Calamities = Катастрофы; Calamity = Катастрофа; Camp = Лагерь; Campaign = Кампания; Cancel = Отмена; Cape Plain = Мысная Равнина; Capital = Столица; Captain = Капитан; Capture = Захватить; Caris = Карис; Castle = Замок; Cathedral = Собор; Cave = Пещера; Central Tableland = Центральное Плоскогорье; Challenge = Испытание; Chapter = Глава; Character = Персонаж; Characters = Персонажи; Charge = Рывок; Chat = Чат; Check-in = Ежедневный вход; Chest = Сундук; Church = Церковь; Civilian = Мирный житель; Claim = Забрать; Class = Класс; Close = Закрыть; Coast = Побережье; Cocoa = Кокоа; Col = Коль; Collect = Собрать; Commander = Командир; Complete = Завершить; Completed = Завершено; Confirm = Подтвердить; Conjurer = Заклинатель; Continue = Продолжить; Convallaria = Конваллария; Cooldown = Перезарядка; Cost = Стоимость; Counter = Контратака; Counterattack = Контратака; Craft = Создать; Crit = Крит; Critical = Критический; Crossbow = Арбалет; Crossroads = Перекрёсток; Crow = Ворона; Crown = Корона; Curse = Проклятие; DEF = ЗАЩ; DOT = Периодический урон; DPS = DPS; Dagger = Кинжал; Dagny = Дагни; Daily = Ежедневное; Damage = Урон; Dancer = Танцовщица; Dantalion = Данталион; Dark = Тьма; Darklight = Темносвет; Darkness = Тьма; Death = Смерть; Death Card = Смерть; Debuff = Ослабление; Defeat = Поражение; Defeated = Повержен; Defend = Оборонять; Defender = Защитник; Deliver = Доставить; Demon = Демон; Deploy = Развернуть; Description = Описание; Desert = Пустыня; Destiny = Рок; Destroy = Уничтожить; Destroyer = Разрушитель; Details = Подробности; Discount = Скидка; Dismiss = Отпустить; Docker = Грузчик; Dockers = Грузчики; Dodge = Уклонение; Dream = Сон; Dreamlands = Мир Грёз; Dungeon = Подземелье; Duration = Длительность; EXP = ОПЫТ; Eagle = Орёл; Earth = Земля; Eastern Crossroads = Восточный Перекрёсток; Edda = Эдда; Elaman = Эламан; Elaman Empire = Империя Эламан; Elite = Элита; Elysium = Элизиум; Encyclopedia = Энциклопедия; Ending = Концовка; Endings = Концовки; Endurance = Стойкость; Enemies = Враги; Enemy = Враг; Energy = Энергия; Enhance = Улучшить; Enzo = Энцо; Epilogue = Эпилог; Episode = Эпизод; Equipment = Снаряжение; Escape = Побег; Escort = Сопроводить; Event = Событие; Events = События; Expires = Истекает; Explore = Исследовать; Faction = Фракция; Failed = Провалено; Falcon = Сокол; Fate = Судьба; Faycal = Фейкал; Filter = Фильтр; Fire = Огонь; Flight = Полёт; Flying = Летающий; Fool's Journey = Путь Шута; Forest = Лес; Forge = Кузница; Formation = Построение; Fortress = Крепость; Fountain = Фонтан; Free = Бесплатно; Freeze = Заморозка; Friend = Друг; Friends = Друзья; Gacha = Гача; Garcia = Гарсия; Garden = Сад; Gate = Ворота; Gather = Собрать; Gladiator = Гладиатор; Gloria = Глория; Golem = Голем; Great Sea of Sand = Великое Песчаное Море; Guard = Стражник; Guide = Руководство; Guild = Гильдия; Guild Journal = Журнал гильдии; Guthred = Гутред; Guzman = Гусман; HP = HP; HP Shield = Щит HP; Hammer = Молот; Hanged Man = Повешенный; Hasna = Хасна; Heal = Исцеление; Healer = Целитель; Healing = Исцеление; Help = Помощь; Hero = Герой; Heroes = Герои; Hideout = Убежище; Hogan = Хоган; Holy = Святой; Homa = Хома; Horse = Лошадь; Ice = Лёд; Iggy = Игги; Immune = Иммунен; Immunity = Иммунитет; In Progress = В процессе; Inanna = Инанна; Ingrid = Ингрид; Insight = Прозрение; Inventory = Инвентарь; Invincible = Неуязвимость; Iria = Ирия; Iria River = Река Ирия; Irian = ирийский; Island = Остров; Judgement = Суд; Jump = Прыжок; Justice = Справедливость; Kareen = Карин; Key = Ключ; Kill = Убийство; King = Король; Kiya = Кия; Knight = Рыцарь; Knights = Рыцари; Knockback = Отброс; Lake Iria = Озеро Ирия; Lance = Копьё; Layla = Лейла; Leader = Предводитель; Leap = Скачок; Legion = Легион; Leonide = Леонид; Level = Уровень; Library = Библиотека; Light = Свет; Lightning = Молния; LilyWill = ЛилиВилл; Limited = Ограниченное; Load = Загрузить; Loading = Загрузка; Locked = Заблокировано; Login = Вход; Logout = Выход; Luxite = Люксит; Luxites = Люкситы; Lv. = Ур.; M.ATK = МАГ.АТК; M.DEF = МАГ.ЗАЩ; Magic = Магия; Magical = Магический; Magnus = Магнус; Mail = Почта; Maitha = Майта; Map = Карта; Marcel = Марсель; Mark = Метка; Market = Рынок; Material = Материал; Max = Макс.; Memories = Воспоминания; Memory = Воспоминание; Mercenaries = Наёмники; Mercenary = Наёмник; Merchant = Торговец; Migliel = Миглиэль; Min = Мин.; Mine = Шахта; Mine Pit = Рудничная Яма; Minion = Прислужник; Mission = Миссия; Misty Swamp = Туманное Болото; Momo = Момо; Monster = Монстр; Mountain = Гора; Mounted = Верховой; Move = Перемещение; NPC = NPC; NRG = ЭНР; Nature = Природа; Nergal = Нергал; New = Новое; No = Нет; Noble = Дворянин; None = Нет; NonoWill = НоноВилл; Northern Lakes = Северные Озёра; Notice = Уведомление; Nungal = Нунгал; OK = ОК; Order = Орден; Owned = Имеется; P.ATK = ФИЗ.АТК; P.DEF = ФИЗ.ЗАЩ; Pack = Набор; Padane = Падане; Pamela = Памела; Pamina = Памина; Papal States = Папские Штаты; Papal States of Rodinia = Папские Штаты Родинии; Parvaneh = Парване; Pass = Пропуск; Passive = Пассивный; Permanent = Постоянное; Personality = Характер; Phantom = Фантом; Physical = Физический; Pit = Яма; Plain = Равнина; Poison = Яд; Port = Порт; Price = Цена; Priest = Жрец; Prince = Принц; Princess = Принцесса; Prison = Тюрьма; Profession = Профессия; Prologue = Пролог; Promote = Повысить; Protect = Защитить; Pull = Притяжение; Purchase = Купить; Queen = Королева; Quest = Задание; Rabi'a Oasis = Оазис Рабиа; Radiance = Сияние; Radiant = Сияющий; Raid = Рейд; Range = Дальность; Rank = Ранг; Rat = Крыса; Rawiyah = Равия; Reaction = Реакция; Recruit = Нанять; Refresh = Обновить; Remaining = Осталось; Rescue = Спасти; Reset = Сброс; Resist = Сопротивление; Retreat = Отступить; Retry = Повторить; Revival = Воскрешение; Revive = Воскрешение; Reward = Награда; Rewards = Награды; River = Река; Road = Дорога; Rodinia = Родиния; Roguelike = Рогалик; Role Bonus = Бонус роли; Ross = Росс; Roster = Реестр; Round = Раунд; Ruins = Руины; Runrun = Рунрун; SPD = СКР; Safiyyah = Сафия; Samantha = Саманта; Samantha Ambrogio = Саманта Амброджио; Sanctuary = Святилище; Sandbox = Песочница; Save = Сохранить; Schacht = Шахт; Sea = Море; Search = Поиск; Seeker = Искатель; Sell = Продать; Settings = Настройки; Sewer = Канализация; Shard = Осколок; Shield = Щит; Shield of Iria = Щит Ирии; Shop = Магазин; Sign-in = Вход; Sigurd = Сигурд; Silence = Безмолвие; Simona = Симона; Sissi = Сисси; Skill = Навык; Skip = Пропустить; Slave = Раб; Sleep = Сон; Slime = Слизь; Soldier = Солдат; Sort = Сортировка; Southern Wilderness = Южная Глушь; Southwest Marshwood = Юго-Западная Топь; Spider = Паук; Spiral of Destinies = Спираль Судеб; Square = Площадь; Staff = Посох; Stage = Этап; Stamina = Выносливость; Star = Звезда; Statue = Статуя; Stealth = Невидимость; Story = История; Street = Улица; Strength = Сила; Stronghold = Оплот; Stun = Оглушение; Success = Успех; Summon = Призыв; Summon unit = Призвать существо; Support = Поддержка; Survive = Выжить; Swamp = Болото; Sweep = Быстрое прохождение; Sword = Меч; Sword of Convallaria = Меч Конвалларии; Taair = Тааир; Talent = Талант; Tank = Танк; Target = Цель; Tarot = Таро; Taunt = Провокация; Tavern = Таверна; Teadon = Тидон; Team = Отряд; Teleport = Телепортация; Temperance = Умеренность; The Chariot = Колесница; The Devil = Дьявол; The Emperor = Император; The Empress = Императрица; The Fool = Шут; The Hermit = Отшельник; The Hierophant = Иерофант; The Lovers = Влюблённые; The Magician = Маг; The Moon = Луна; The Star = Звезда; The Sun = Солнце; The Tower = Башня; The World = Мир; Throne = Трон; Tiger = Тигр; Tips = Подсказки; Token = Жетон; Tome = Фолиант; Total = Всего; Tower = Башня; Town = Город; Train = Тренировать; Trait = Черта; Transform = Превращение; Treasure = Сокровище; Trinket = Аксессуар; True Damage = Чистый урон; Turn = Ход; Tutorial = Обучение; Ultimate = Ультимейт; Unavailable = Недоступно; Undead = Нежить; Union = Союз; Unit = Боец; Units = Бойцы; Unlocked = Разблокировано; Upgrade = Улучшение; Vermund = Вермунд; Victory = Победа; Village = Деревня; Villager = Житель; Vlad = Влад; Vlder = Влдер; Vlder Tribes = Племена Влдер; Vlderian = влдерец; Vlderians = Влдерцы; Vltar Mountain = Гора Влтар; Voyager = Странник; Vulnerable = Уязвимость; Wagar = Вагар; Wall = Стена; Wand = Жезл; Warehouse = Склад; Warrior = Воин; Watcher = Наблюдатель; Water = Вода; Waverun = Вейверан; Waverun City = Вейверан; Weakness = Слабость; Weapon = Оружие; Weekly = Еженедельное; Wheel of Fortune = Колесо Фортуны; Whispers of Tarot = Шёпот Таро; Wind = Ветер; Wolf = Волк; Wolves = Волки; World = Мир; Xavier = Ксавье; Yes = Да; _comment = Ключевой глоссарий EN->RU. Обязателен для всех переводчиков. Имена собственные транслитерированы; термины согласованы.
+
+CHARACTER GENDERS (verified; m = мужчина, f = женщина):
+"Bat" — мужчина
+"Bat" Member — мужчина
+"Blindy" — мужчина
+"Bugsy" — мужчина
+"Bugsy," played by Layla — женщина
+"Busybody" — мужчина
+"Chainsmith" Bruto — мужчина
+"Fishmonger" — мужчина
+"Inanna" — женщина
+"Kaul" — мужчина
+"Layla" — женщина
+"Nailfinger" — мужчина
+"Omerta" — мужчина
+"Pamina" — женщина
+"Powertonic" — мужчина
+"Tristan" — женщина
+"Wolf Breeder" Hagen — мужчина
+Academy Combat Champion — мужчина
+Acambe — мужчина
+Acambe Caravan Escort — мужчина
+Adjutant — мужчина
+Adjutant Yasen — мужчина
+Advance Order Candidate — мужчина
+Afra — женщина
+Agata — женщина
+Agile Phantom — мужчина
+Agitated Rioter — мужчина
+Alexei — мужчина
+Alisa — женщина
+Ambush of the Union — мужчина
+An Unsuccessful Candidate — мужчина
+An unsuccessful candidate — мужчина
+Angler — мужчина
+Angry Commonblood — мужчина
+Angry Docker — мужчина
+Angry Drunkard — мужчина
+Angry Housekeeper — мужчина
+Angry Luxite Conjurer — мужчина
+Angry Pureblood — мужчина
+Angry Rebel — мужчина
+Angry Rioter — мужчина
+Angry Slave — мужчина
+Angry Union Member — мужчина
+Angry Youth — мужчина
+Anna — женщина
+Anxious Slaver — мужчина
+Arena Referee — мужчина
+Armed Housekeeper — мужчина
+Armed Individual — мужчина
+Armorer — мужчина
+Arrogant Slaver — мужчина
+Arsonist — мужчина
+Arsonist Leader — мужчина
+Asylum "Patient" — мужчина
+Auguste — мужчина
+Auguste's Memories — мужчина
+Auntie's Memories — женщина
+Ayishah — женщина
+Bad Brutebear — мужчина
+Bakery Owner — мужчина
+Baloor — мужчина
+Banquet Guest — мужчина
+Banquet Host — мужчина
+Barbecue — мужчина
+Battered Gladiator — мужчина
+Believer Appealing for Reform — мужчина
+Bell's Memories — мужчина
+Bereaved Father — мужчина
+Beryl — женщина
+Beryl as Village Chief — женщина
+Beryl as king — женщина
+Beryl as mage — женщина
+Beryl mimicking an oven — женщина
+Beryl's Message — женщина
+Big Joe — мужчина
+Billa — мужчина
+Billa's Memories — женщина
+Bishop Gray — мужчина
+Black Sea — мужчина
+Black Sea Member — мужчина
+Black Wolf King — мужчина
+Bloodthirsty Slaver — мужчина
+Bloodtusk Chieftain — мужчина
+Bloodtusk War Chief — мужчина
+Bogna — женщина
+Bomber — мужчина
+Boss — мужчина
+Boss Drum — мужчина
+Brada — мужчина
+Brave Sword — мужчина
+Breeder — мужчина
+Bridge "Blindy" — мужчина
+Bridge "Fishmonger" — мужчина
+Bridge "Powertonic" — мужчина
+Bridge Battle Master — мужчина
+Bridge Beast Tamer — мужчина
+Bridge Member — мужчина
+Bridge Underboss — мужчина
+Bunny Luna — женщина
+Bunny White — женщина
+Busy Lady — женщина
+Butcher — мужчина
+Bystander — мужчина
+Cal — мужчина
+Calm Youth — мужчина
+Camelot — мужчина
+Candidate of The Hanged Men — мужчина
+Captured Vlderian — мужчина
+Caravan Escort — мужчина
+Caris — женщина
+Carpenter — мужчина
+Cautious Crew Member — мужчина
+Chakler — мужчина
+Cheerful Leader — мужчина
+Chilchuck — мужчина
+Ciri — женщина
+Clara — женщина
+Client Billa — мужчина
+Cocoa — женщина
+Col — женщина
+Col mimicking a storage box — женщина
+Col's Memories — женщина
+Comrade — мужчина
+Confident Believer — мужчина
+Consignee — мужчина
+Copycat — мужчина
+Copycat Leader — мужчина
+Cowardly Bridge Member — мужчина
+Craftsperson — мужчина
+Credenza — женщина
+Dalarab — мужчина
+Dancer Imitation — женщина
+Dantalion — мужчина
+Darklight Believer — мужчина
+Darklight Believer Leader — мужчина
+Darklight Chief — мужчина
+Darklight Conjurer — мужчина
+Darklight Fanatic — мужчина
+Darklight Follower — мужчина
+Darklight Heretic — мужчина
+Darklight Leader — мужчина
+Darklight Member — мужчина
+Darklight Preacher — мужчина
+Darklight Pursuer — мужчина
+Darklight Reinforcement — мужчина
+Darklight Remnant — мужчина
+Darklight Sapper — мужчина
+Darkwhale's Boss — мужчина
+Darkwhales Member — мужчина
+Darkwhales Underboss — мужчина
+Delicate Lady — женщина
+Desert Thieves Leader — мужчина
+Desert Wolf of the Sunfire Corps — мужчина
+Deserter — мужчина
+Desperate Believer — мужчина
+Director of Security — мужчина
+Disdainful Pureblood — мужчина
+Disgruntled Mutterings — мужчина
+Distraught Youth — мужчина
+Docker — мужчина
+Docker "Blindy" — мужчина
+Docker "Fishmonger" — мужчина
+Docker "Powertonic" — мужчина
+Doppler — мужчина
+Dora — женщина
+Drill Overseer — мужчина
+Drunken Believer — мужчина
+Drunken Militia — мужчина
+Duel Host — мужчина
+Echoing Drunkard — мужчина
+Edda — женщина
+Ellem — мужчина
+Ellis — мужчина
+Encircling Forsaken — мужчина
+Enraged Individual — мужчина
+Envoy — мужчина
+Estra — женщина
+Etrey — мужчина
+Examiner — мужчина
+Excited Commonblood — мужчина
+Excited Pureblood — мужчина
+Excited Slaver — мужчина
+Excited Unclean — мужчина
+Exhausted Food Escort — мужчина
+Fabien — мужчина
+Falin — женщина
+Fanatic Lab Staff — мужчина
+Fanatical Darklight Fanatic — мужчина
+Fanatical Propagator — мужчина
+Fatigued Forsaken — мужчина
+Faycal — мужчина
+Faycal's Memories — мужчина
+Fearful Bridge Member — мужчина
+Fernando — мужчина
+Fervent Slave — мужчина
+Fiamma — женщина
+Fierce Housekeeper — женщина
+Finalter — женщина
+Finn — мужчина
+Fire Dancer — женщина
+Fire Eagle Leader — мужчина
+Flavia — женщина
+Fleeing Bridge Member — мужчина
+Fleeing Unclean — мужчина
+Flustered Dancer — женщина
+Flustered Militia — мужчина
+Followers — мужчина
+Food Escort — мужчина
+Foreign Slaver — мужчина
+Former Darklight Member — мужчина
+Fortress Garrison — мужчина
+Frank — мужчина
+Frank's Florist — мужчина
+Frank's florist — женщина
+Frederick — мужчина
+Frederick's Memories — мужчина
+Freed Sorceress — женщина
+Freych — мужчина
+Frontal Feint Forces — мужчина
+Frustrated Mutterings — мужчина
+Fugitive — мужчина
+Furious Person — мужчина
+Gamair — мужчина
+Garcia — женщина
+Geralt — мужчина
+Gladiator "Vulture" — мужчина
+Gladiator Referee — мужчина
+Gloria — женщина
+Gloria's Memories — женщина
+Goldenlion War Chief — мужчина
+Goldenlion War Chief Lev — мужчина
+Gorami's Memories — мужчина
+Goran — мужчина
+Gray Wolf — мужчина
+Great Trading Post Leader — мужчина
+Greedy Rioter — мужчина
+Groom Tuller — мужчина
+Guerrilla — мужчина
+Guest with Fierce Eyes — мужчина
+Gunfire observer of the King's Army — мужчина
+H.M. Candlelight — мужчина
+H.M. Dark Conjurer — мужчина
+H.M. Hawk — мужчина
+H.M. Iron Punch — мужчина
+H.M. Scarlet Salmon — мужчина
+Halberd Rose — женщина
+Hamson — мужчина
+Hanged Men Candidate — мужчина
+Hanged Men Coyle — мужчина
+Hanged Men Garret — мужчина
+Gill the Bartender — женщина (Гилл Трактирщица)
+Hanged Men Member — мужчина
+Hashem — мужчина
+Hasna — женщина
+Head of the Papal States of Rodinia — мужчина
+Heath — женщина
+Helpless Passerby — мужчина
+Herald — мужчина
+Herald of the Kingdom of Iria — мужчина
+Heretic — мужчина
+Heshan — мужчина
+Hols — мужчина
+Homa — женщина
+Homa's Mutterings — женщина
+Hungry Youth — мужчина
+Iggy — мужчина
+Igor — мужчина
+Imi — женщина
+Impatient Mother — женщина
+Impatient Rioter — мужчина
+Impulsive Forsaken — мужчина
+Inanna — женщина
+Indignant Artisan — мужчина
+Injured Crew Member — мужчина
+Injured Dancer — женщина
+Injured Undying Mask — мужчина
+Injured Vlderian — мужчина
+Inspector — мужчина
+Instigator — мужчина
+Insubordinate Bridge Member — мужчина
+Insurgent — мужчина
+Insurgent leader — мужчина
+Irian Wounded — мужчина
+Iron Bear Leader — мужчина
+Iron Fist Leon — мужчина
+Iron Thorns Observer — мужчина
+Ivan — мужчина
+Janitor — мужчина
+Janitor Imitation — мужчина
+Jessica — женщина
+Jonathan — мужчина
+Joshua — мужчина
+Journalist — мужчина
+K.A. Fire Conjurer — мужчина
+Kadar — мужчина
+Kaul — мужчина
+Khalid — мужчина
+Khalid's Underling — мужчина
+Kianshir — мужчина
+Kid — мужчина
+Kidnapper — мужчина
+Killer — мужчина
+Killer Leader — мужчина
+King Beryl — женщина
+King's Army — мужчина
+King's Army Champion Archer — мужчина
+King's Army Conjurer Merril — мужчина
+King's Army Defector — мужчина
+King's Army Defender — мужчина
+King's Army Herald — мужчина
+King's Army Messenger — мужчина
+King's Army in Mornrays Castle — мужчина
+Kingdom Resident? — мужчина
+Kiya — женщина
+Kota — мужчина
+Kvare — мужчина
+Lab Assistant — мужчина
+Lab Staff — мужчина
+Lagging Vlderian — мужчина
+Laios — мужчина
+Lakai — мужчина
+Lakeside Town Militia — мужчина
+LawnGreen — мужчина
+Layla — женщина
+Leader of the Vagabonds — мужчина
+Leonide — мужчина
+Lieutenant Vida — женщина
+Light of Sanctuary Bishop — мужчина
+Lilina — женщина
+LilyWill — женщина
+LilyWill's Memories — женщина
+Lov — мужчина
+Low-Ranked Bridge Member — мужчина
+Low-level Janitor — мужчина
+Luccia Gladiator — мужчина
+Luccian Unclean — мужчина
+Lucky Bag Keeper — мужчина
+Lukamar — женщина
+Lurking Forsaken — мужчина
+Lurking H.M. — мужчина
+Lutfi — мужчина
+Lutfi's Memories — мужчина
+Lutfi's Squire — мужчина
+Luvata — женщина
+Luxite Smuggler — мужчина
+Mage Beryl — женщина
+Magnus — мужчина
+Magnus's Memories — мужчина
+Maitha — женщина
+Maitha mimicking a storage box — женщина
+Maitha on the Left — женщина
+Maitha on the Right — женщина
+Maitha's Memories — женщина
+Marauder — мужчина
+Marauder Boss — мужчина
+Marauder Leader — мужчина
+Marauder Traitor — мужчина
+Marcille — женщина
+Marshal Layla — женщина
+Martha — женщина
+Master Breaker "Mad Flower" — мужчина
+Matthis' Underling — мужчина
+Maxon — мужчина
+Meddlesome Rioter — мужчина
+Medicine Hoarder — мужчина
+Megan — женщина
+Memories of Kurt — мужчина
+Miguel — мужчина
+Miguel's Memories — мужчина
+Military Academy Cadet — мужчина
+Militia Sapper — мужчина
+Miner's Wife — женщина
+Mohr — мужчина
+Mohr's Memories — мужчина
+Momo — женщина
+Momo's Adoptive Father — мужчина
+Momo's Adoptive Mother — женщина
+Mornrays Castle Garrison — мужчина
+Mutant — мужчина
+Mysterious Aristocrat — мужчина
+Mysterious Cat — мужчина
+Mysterious Operative — мужчина
+Mysterious Stranger — мужчина
+Nameless Sorceress — женщина
+Neland Revolutionary — мужчина
+Nergal — мужчина
+Nergal's Memories — мужчина
+Nervous Union Member — мужчина
+Newly Joined Forsaken — мужчина
+Nikolai — мужчина
+NonoWill — женщина
+NonoWill's Memories — женщина
+Nora's Memories — женщина
+Nosy Audience — мужчина
+Nydia — женщина
+Official — мужчина
+Oilo — мужчина
+Olar — мужчина
+Old Granny — женщина
+Old Slave Craftsperson — мужчина
+Olga — женщина
+Onlooker — мужчина
+Oppressed Bridge Member — мужчина
+Oppressed Bridge Member 1 — мужчина
+Oppressed Bridge Member 2 — мужчина
+Oppressed Bridge Member 3 — мужчина
+Order Infiltrator? — мужчина
+Order Member — мужчина
+Outlaw — мужчина
+Outlaw Deputy Leader — мужчина
+Outlaw Felon — мужчина
+Outlaw Leader — мужчина
+Outlaw Minion — мужчина
+Pamina — женщина
+Pamina's Subordinate — мужчина
+Panicked Darklight Fanatic — мужчина
+Panicked Lab Staff — мужчина
+Panicked Rioter — мужчина
+Panicked Slave — мужчина
+Papal Judge — мужчина
+Papal Scholar — мужчина
+Papal States Engineer — мужчина
+Papal States Gladiator — мужчина
+Papal States Leader — мужчина
+Papal States Overseer — мужчина
+Papal States Researcher — мужчина
+Parsifal — мужчина
+Passerby — мужчина
+Passerby with Head Injury — мужчина
+Patrol Member — мужчина
+Patrol Team Leader — мужчина
+Patroller — мужчина
+Patrolling Veteran — мужчина
+Perekin — мужчина
+Perlevit — мужчина
+Person with a Bandaged Head — мужчина
+Peter — мужчина
+Pieler — мужчина
+Piro — мужчина
+Piro's Memories — мужчина
+Poker-face Marauder — мужчина
+Pooch Runrun — женщина
+Pooch Runrun's Father — мужчина
+Pooch Runrun's Mother — женщина
+Port Master Khalid — мужчина
+Prisoner — мужчина
+Proud Pureblood — мужчина
+Puru King — мужчина
+Quartermaster — мужчина
+Question Raiser — мужчина
+Ragnar — мужчина
+Rational Rebel — мужчина
+Rawiyah — женщина
+Rawiyah's Memories — женщина
+Rebel — мужчина
+Rebel Leader — мужчина
+Rebelling Bridge Member — мужчина
+Receptionist — женщина
+Reckless Docker — мужчина
+Recruited Flame Conjurer — мужчина
+Red Lotus — женщина
+Referee — мужчина
+Repentant Believer — мужчина
+Retired Veteran — мужчина
+Rico — женщина
+Rimas — мужчина
+Riot Instigator — мужчина
+Riot Leader — мужчина
+Ristaff — мужчина
+Roan — мужчина
+Rogneda — женщина
+Roseate — женщина
+Ruslan — мужчина
+Sabeel's Memories — мужчина
+Sabel — мужчина
+Safiyyah — женщина
+Samara the Flamespinner — женщина
+Sanctuary Preacher — мужчина
+Santan the Gladiator — мужчина
+Sascha — женщина
+SchackLulu — женщина
+Scupien — мужчина
+Sean — мужчина
+Security — мужчина
+Security Bureau Blockader — мужчина
+Security Bureau Chief Freych — мужчина
+Security Bureau Member — мужчина
+Seeker Master — мужчина
+Self-claimed "Professor" — мужчина
+Self-proclaimed Roster Killer — мужчина
+Selina — женщина
+Sena — женщина
+Senshi — мужчина
+Shahin — мужчина
+Shahnaz — женщина
+Shams — мужчина
+Shansyl — мужчина
+Shivering Ruffian — мужчина
+Silver Wolf — мужчина
+Silversmith — мужчина
+Simona — женщина
+Slave — мужчина
+Slave Caravan Leader — мужчина
+Slave Craftsperson — мужчина
+Slave Dancer — женщина
+Slave Owner — мужчина
+Slave Owner Korda — мужчина
+Slaver's Squire — мужчина
+Slaver's Wife — женщина
+Smuggler — мужчина
+Snakehead — мужчина
+Snakehead Waeh — мужчина
+Sneaky Housekeeper — мужчина
+Sniper — мужчина
+Sorceress Nora — женщина
+Spider Boss — женщина
+Spiritual Practitioner — мужчина
+Squire — мужчина
+Staunch Follower — мужчина
+Steady Forsaken — мужчина
+Stealth Master "Viper" — мужчина
+Stealthy Youth — мужчина
+Store Owner — мужчина
+Storyteller — мужчина
+Strong Youth — мужчина
+Strong-Looking Lady — женщина
+Surrounded Unclean — мужчина
+Suspect Ellem — мужчина
+Suspicious Believer — мужчина
+Suspicious Candidate — мужчина
+Suspicious Drinker — мужчина
+Suspicious Person — мужчина
+Suspicious Unclean — мужчина
+Svana — женщина
+Sylvia? — женщина
+Taair — мужчина
+Taair's Memories — мужчина
+Tanned Angler — мужчина
+Teadon — мужчина
+Teadon's Memories — мужчина
+Terrified Person — мужчина
+The Contact — мужчина
+The Dockers — мужчина
+The Drunk — мужчина
+The Enraged Brother — мужчина
+The Fixer — мужчина
+The Forsaken — мужчина
+The Hanged Men Inquisitor — мужчина
+The Judge — мужчина
+The Knower — мужчина
+The Lowly Slave Dancer — женщина
+The Mysterious Judge — мужчина
+The Mysterious One — мужчина
+The Mysterious Peddler — мужчина
+The Undying Mask "Dread Husk" — мужчина
+The Union Reinforcement — мужчина
+The bomber — мужчина
+The survivor — мужчина
+The veteran on patrol — мужчина
+Theon's wife — женщина
+Thieves Guild Bordeaux — мужчина
+Thieves Guild Elite Ice Conjurer — мужчина
+Thieves Guild Hiso — мужчина
+Thieves Guild Patroller — мужчина
+Thieves Guild Raster — мужчина
+Thieves Guild Schuley — мужчина
+Timid Believer — мужчина
+Timid Disciple — мужчина
+Timid Forsaken — мужчина
+Timid Slave — мужчина
+Torg — мужчина
+Tough-looking Marauder — мужчина
+Touring Dancer — женщина
+Trade Director Matthis — мужчина
+Trainer Brick — мужчина
+Trainer Gorgo — мужчина
+Trainer Lone Wolf — мужчина
+Trainer Morgo — мужчина
+Trainer Spiky — мужчина
+Traitor in Disguise of King's Army — мужчина
+Tranquillo — мужчина
+Tranquillo's Memories — мужчина
+Transport Troop Member — мужчина
+Trap Master "Bobcat" — мужчина
+Triss — женщина
+Tristan — женщина
+Trixie — женщина
+Troublemaker — мужчина
+Ulya — женщина
+Unconscious Transport Troop Member — мужчина
+Underground Lab Chief — мужчина
+Uneasy Rioter — мужчина
+Unidentified Person — мужчина
+Union Ambassador — мужчина
+Union Member — мужчина
+Upset Person — мужчина
+Urho the Benevolent — мужчина
+Valentin — мужчина
+Valerie — женщина
+Vassal — мужчина
+Venerable Old Lady — женщина
+Vespera — женщина
+Vlder Host — мужчина
+Vlderian — мужчина
+Vlderian Dancer — женщина
+Vlderian Orphan — мужчина
+Vlderian Patroller — мужчина
+Vlderian Representative — мужчина
+Wandering Drunkard — мужчина
+Wandering Trixie — женщина
+Weakened Vlderian — мужчина
+Wild Boar Boss — мужчина
+Wise Phantom — мужчина
+Wolf King — мужчина
+Women warriors in Vlder — женщина
+Wounded Darklight Fanatic — мужчина
+Wounded Transport Troop Member — мужчина
+Wrathful Mutterings — мужчина
+Xavier — мужчина
+Yegāneh — женщина
+Yennefer — женщина
+Young Nergal — мужчина
+Youth — мужчина
+Yserinde — женщина
+Zhuk — мужчина
+{黑猫昵称} — мужчина
+
+HARD RULES (from manual QA):
+- The player character ({玩家昵称} / PlayerName) has NO gender: never use
+  gendered forms referring to them; rephrase impersonally if needed.
+- The black cat pet ({黑猫昵称}) is male ("он").
+- "Mysterious Cat" is male.
+- Protagonist-addressing lines must not assume player gender.
+
+GAME LORE (web research):
+# Sword of Convallaria — общий лор (research)
+
+Источники: convallaria.fandom.com (Sword of Convallaria Wiki), wiki.biligame.com/llzj (кит. офиц. BWIKI 铃兰之剑),
+gamewith.net, soc.xd.com (официальный сайт), baike.baidu.com. Дата сбора: 2026-07-31.
+
+## Игра
+
+- **Sword of Convallaria** (кит. 铃兰之剑：为这和平的世界 «Меч Конвалларии: ради этого мира мира», яп. 鈴蘭の剣) —
+  тактическая RPG от XD Entertainment (XD Inc.). Китайский релиз: 2023-08-07; глобальный: 2024-07-31 (Steam/iOS/Android).
+- Режимы истории:
+  - **The Fool's Journey** («Путь Глупца») — основной гача-режим; путешествие по Морю Хаоса, главы привязаны к картам Таро.
+  - **Spiral of Destinies** («Спираль судеб», в спикерах также SoD) — сюжетный режим с маршрутами и 10+ концовками
+    (маршруты: Sword of Convallaria / For This World of Peace, Night Crimson, Eternal Awakening и др.).
+- **Протагонист (игрок, "Voyager"/капитан/лидер отряда)**: жертва резни в Waverun City, просыпается с амнезией
+  в загадочном месте **Elysium**, где его встречает говорящий кот. Пол и имя выбираются игроком
+  (внешность можно менять за 50 Hope Luxite) → в переводе реплики протагониста и обращения к нему НЕЙТРАЛИЗОВАТЬ.
+- **Mysterious Cat (谜之猫)** — говорящий кот, «навигатор из Моря Хаоса» (Sea of Chaos), прибывший «с края времён и
+  пространств, из места пересечения судеб» ради «желания» игрока. Гид по Elysium. Официально пол не указан;
+  CV женские (кит. 张琦, яп. Aoi Yūki 悠木碧), но по ручной проверке игровых текстов кот — **самец**;
+  по возможности нейтрализовать. Он же, судя по всему, чёрный кот-спутник игрока.
+- **Море Хаоса (Sea of Chaos)** — потустороннее измерение, где скрыта «сила бросить вызов судьбе»; там же квест за Таро.
+- **Calamities (Бедствия)** — враги из Моря Хаоса, пронумерованные по старшим арканам Таро
+  (Calamity I "Magician", Calamity VII "The Chariot", Calamity XVII "The Star" и т.д.).
+- **Tarot (Таро)** — сквозная система образов: каждая глава Fool's Journey ассоциирована с арканом
+  (гл.2 Brothers — The Emperor; гл.3 Book of Vlderians — The Moon; гл.6 (Miguel) — The Devil;
+  гл.7 Knight's Lance (Gloria/Teadon) — Temperance; гл.9 Bird Cage (Taair) — The Sun;
+  гл.10 The Hanged Men — The Hanged Man и т.д.). Tarot-артефакты — также игровая экипировка.
+- **Judgment Day / «Судный день»** — отдельной статьи в вики нет (не найдено); ближайший задокументированный
+  концепт — цель Darklight: «позволить тьме поглотить всё, чтобы принести финальное спасение».
+
+## Мир: континент Rodinia (Родиния)
+
+- **Luxite (Люксит, 晶石)** — загадочный минерал-кристалл с огромной энергией; магические и взрывные свойства.
+  Впервые найден >10 лет назад под Radiant City после землетрясения; Иерофант объявил его «даром света»,
+  добыча/исследования — под монополией Light of Sanctuary. Находки в Ирии сломали монополию → причина всех конфликтов.
+  Активируется «резонансом духовной волны» одарёнными людьми; Darklight ставит на людях эксперименты по трансформации
+  (жертвы: Гузман, Момо, Берил, Креденца). Стратегический ресурс №1.
+- **Radia
+
+CHARACTER NOTES (web research):
+# Sword of Convallaria — база персонажей (web research)
+
+Источники: convallaria.fandom.com (биографии героев), gamewith.net (профили, CV), wiki.biligame.com/llzj (BWIKI, биографии 他/她, CV),
+tieba.baidu.com (сводный список полов легендарных героев на патч Caris), baike.baidu.com. Дата: 2026-07-31.
+Имена даны ТОЧНО как в `_ru_repo/data/speakers_gender.json` (где спикер существует). Пол: m/f.
+
+Обозначения источников: [F]=fandom-вики (местоимения в биографии), [G]=gamewith, [B]=biligame BWIKI, [T]=tieba-список, [CV]=по сэйю.
+
+## 1. Играбельные герои (Legendary/Epic, именные)
+
+| EN-имя | пол | Фракция / роль | Возраст, характер, речь | Отношения | Ист. |
+|---|---|---|---|---|---|
+| Rawiyah | f | Лидер Sword of Convallaria, клеймор | Взрослая, тёплая, прямая; «старшая сестра» отряда | Приёмная мать Maitha; подруга детства Safiyyah (вместе учились в K.A. Academy); лидер Faycal | [F][T] |
+| Maitha | f | Sword of Convallaria, Defender (Mercenary Girl) | Юная, добрая, неунывающая; простая живая речь | Приёмная дочь Rawiyah; подруга Faycal | [F][T] |
+| Faycal | m | Sword of Convallaria, лучник (Mercenary Boy) | Юноша, замкнутый, недоверчивый к чужим; сирота | Воспитанник Rawiyah, «семья» с Maitha; однокурсник Nungal по академии (вер. Arrow of the Homeland) | [F][T] |
+| Beryl | f | Sword of Convallaria / Papal States, чародейка | ВЗРОСЛАЯ, но выглядит и ведёт себя как ребёнок (люксит-эксперименты затормозили рост); болтливая, чудаковатая, говорит о себе «гений» | Ученица Luvata; держит Luxite Workshop в городке | [F][T] |
+| Col | f | Наёмники Мигеля (Masked Assassin) | ДЕВОЧКА под маской (все считают мальчиком — это сюжетный твист); говорит как маленький ребёнок, коротко, отстранённо; любит кошек | Приёмная дочь Miguel (подобрал при смерти; маска — его подарок) | [F][T][G] |
+| Miguel | m | Капитан Miguel Mercenary Group | Взрослый циник, поклоняется деньгам | Приёмный отец Col | [F][T] |
+| Momo | f | Vlder / Sword of Convallaria (Luxite Resonant) | Девушка-влдерка, заторможенная, отрешённая, «пустая» речь; шрамы от экспериментов | Жертва экспериментов Tranquillo; подруга по плену Sascha; «тьма в сердце» как друг | [F][T] |
+| NonoWill | f | Vlder, реформатор | Тихая, храбрая; красиво поёт | Младшая сестра вождя LilyWill | [F][T] |
+| Inanna | f | Принцесса Ирии (3-й ребёнок) | Молодая, добрая, старается быть «идеальной принцессой» | Дочь Faris и Sylvia; младшая сестра Dantalion и Lutfi; подруга детства Ayishah | [F][T] |
+| Inanna of Convallaria | f | та же Inanna (версия-воительница) | Освобождённая от долга принцессы: уверенная, свободная | см. Inanna | [F] |
+| Nungal | f | Hanged Men, арбалетчица | ДЕВУШКА (имя мужско-звучащее!); тихая, застенчивая, сладкая | Младшая сестра Nergal; приёмная дочь Pamina; воспитанница Safiyyah | [F][T] |
+| Nergal | m | Hanged Men, стратег | Молодой, серьёзный; живёт ради сестры и Ирии | Старший брат Nungal; приёмный сын Pamina; воспитанник Safiyyah | [F][T] |
+| Safiyyah | f | Командир Hanged Men | Взрослая, холодновато-опасная снаружи, добрая внутри; маска жёсткости | Внебрачная дочь Kvare; правая рука и доверенное лицо Dantalion; подруга детства Rawiyah; вырастила Nergal и Nungal; подруга детства Kiya | [F] |
+| Dantalion | m | Старший принц, регент Ирии | Мрачный, скрытный, железная рука | Старший сын Faris; брат Lutfi и Inanna; основатель Hanged Men | [F][T] |
+| Lutfi | m | Второй принц Ирии | Красноречивый, честолюбивый, комплекс непризнания | Сын Faris; младший брат Dantalion, старший брат Inanna | [F] |
+| Kvare | m | Министр финансов Ирии | Зрелый, спокойный, всё просчитывает | Отец Safiyyah (внебрачной); соратник короля Faris по войне; хозяин служанки Kiya | [F] |
+| Magnus | m | Маршал King's Army | Пожилой ветеран, «военная душа» Ирии | Наставник обоих принцев; сторонник Dantalion | [F][T] |
+| Pamina | f | Генерал King's Army (Waverun) | ЖЕНЩИНА-генерал; суровая, прямая как копьё; нежна только с детьми | Приёмная мать Nergal и Nungal; соратница Faris | [F] |
+| Xavier | m | Молодой командир, глава Spear of Iria | Молодой, фанатично предан Ирии; сирота на гос. воспитании | Служит Dantalion | [F][T] |
+| Ayishah | f | Рыцарь-гвардеец Inanna | Мягкая, спокойная, решительная; «старшая сестра» для принцессы | Подруга детства Inanna; ученица королевы Sylvia | [F] |
+| Layla | f | Капитан Waverun Security Bureau Mobile Squad | Элегантная, тёплая, идеалистка из дворян | Старшая подруга Safiyyah и Rawiyah по академии | [F] |
+| Edda | f | Лидер Сопротивления (Waverun) | Волевая, железная хватка под мягкостью | Родом из семьи ремесленников Waverun | [F][T] |
+| Tristan | f | Глава банды Dockers (Waverun) | ЖЕНЩИНА! Дерзкая, уличная, свободная речь; верна «семье»-банде; berserk-боец | Подруга/покровительница Kota и Imi | [F][G] |
+| Gloria | f | Паладин Union, копьё Longinus | Молодая, образцовая рыцарша; речь благородная, кодекс чести | Подопечная и ученица Teadon; кумир Clara | [F][T] |
+| Teadon | m | Старший рыцарь, адъютант Gloria | Пожилой, вежливый, основательный | Соратник отца Gloria (дом Roland), её опекун | [F][T] |
+| Simona | f | Ледяная рыцарь Union (род Yngling) | Амбициозная, холодная, высокомерная | Ушла в Advance Order к Auguste | [F][T] |
+| Auguste | m | Рыцарь Совета, глава Advance Order | Одноглазый, сломанный меч Gramm; ледяной, безжалостный | Подчинённый Совета Рыцарей | [F][T] |
+| Camelot | m | «Король Суда», один из 3 Королей Рыцарей | Харизматичный завоеватель, культ силы | Завоевал родину Yserinde и Nydia; противник Selina | [F] |
+| Yserinde | f | Первый советник Lionhearted Knights | Опасно умная, спокойная интриганка | Старшая сестра Nydia; бывшая принцесса поверженного королевства; служит Camelot | [F] |
+| Nydia | f | Лучница «Deathbird» | Молчаливая, замкнутая, «предвестница смерти» | Младшая сестра Yserinde | [F] |
+| Parsifal | m | Рыцарь-отступник (Oathbreaker) | Благородный, изломанный предательством ордена | Сын главы Iron Thorn Knights | [F] |
+| Selina | f | Командир рыцарей-изгнанников | ЖЕНЩИНА-рыцарь; стойкая, совестливая | Ученица рыцаря Ra
