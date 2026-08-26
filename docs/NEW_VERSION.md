@@ -100,4 +100,4 @@ venv/Scripts/python build_ru_bundle.py dist
 По `docs/RELEASE.md`. **Всегда включать готовый `font.unity3d`** (и остальные
 шрифтовые бандлы из `dist/assets/`) как есть — шрифтовой пайплайн заморожен,
 перересборка не нужна, если разработчик не трогал font-бандлы (иначе —
-`bake_cyrillic.py` из новых оригиналов + `tighten_baked.py` ×0.80, см. README).
+`bake_cyrillic.py` из новых оригиналов + `scale_cyr_metrics.py` ×0.85, см. README).

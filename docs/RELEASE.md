@@ -53,7 +53,7 @@ dist/assets/lua/lua_dblang_en.unity3d
 `login_font.unity3d` и `localization/en/font.unity3d`) входит в каждый релиз
 **без изменений**. Не перерендеривать и не пересобирать, пока не всплывёт
 баг глифа или XD не изменит font-бандлы в апдейте игры (тогда — печь из
-новых чистых оригиналов по README, + `tighten_baked.py` ×0.80).
+новых чистых оригиналов по README, + `scale_cyr_metrics.py` ×0.85).
 
 ## Версия и зип
 
