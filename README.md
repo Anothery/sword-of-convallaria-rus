@@ -28,6 +28,15 @@ LLM перевод **Sword of Convallaria** на русский язык.
 
 ---
 
+## Русификаторы для Android
+
+На основе моего русификатора два энтузиаста независимо сделали русификаторы под Android! Выкладываю оба проекта.
+
+- [Русификатор Android от 22grammov с патчером (GitHub)](https://github.com/mamka-sobaki/android-russifier-sword-of-convallaria/releases/tag/v1.3.0). Инструкция в [README проекта](https://github.com/mamka-sobaki/android-russifier-sword-of-convallaria/blob/main/README.md).
+- [Русификатор Android от Malboro без патчера (Google Drive)](https://drive.google.com/file/d/1reVPNk2B8L0fg9cRTRZ3_PXzTbz8CuIQ/view?usp=sharing). Инструкция по установке внутри архива.
+
+---
+
 ## Установка 
 
 1. Скачайте архив из раздела
